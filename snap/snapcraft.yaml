@@ -20,7 +20,7 @@ description: |
   Authenticate by exporting a GITHUB_TOKEN (and, for the Gemini backend, a
   GEMINI_API_KEY) in your environment before running ragrev.
 
-license: GPL-3.0
+license: MIT
 website: https://github.com/mohqas/ragrev
 source-code: https://github.com/mohqas/ragrev
 issues: https://github.com/mohqas/ragrev/issues
